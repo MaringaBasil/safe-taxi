@@ -1,0 +1,19 @@
+ {
+  "name": "Safe Taxi App - Scholar Transport Management",
+  "short_name": "Safe Taxi",
+  "description": "Secure scholar transport management for South African townships",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0056b3",
+  "orientation": "portrait",
+  "categories": ["transportation", "education", "safety"],
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "any",
+      "type": "image/x-icon"
+    }
+  ]
+}
+
